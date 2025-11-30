@@ -1,0 +1,19 @@
+﻿@page
+@model LoginModel
+@{
+    ViewData["Title"] = "Student Login - Knowledge Park";
+}
+
+<h1>Student Login</h1>
+
+<form method="post" style="max-width:400px;">
+
+    <label>Email:</label><br />
+    <input type="email" name="Email" required style="width:100%; padding:10px;" /><br /><br />
+
+    <label>Password:</label><br />
+    <input type="password" name="Password" required style="width:100%; padding:10px;" /><br /><br />
+
+    <button type="submit" style="padding:10px 20px;">Login</button>
+
+</form>

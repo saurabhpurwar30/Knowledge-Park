@@ -1,0 +1,26 @@
+﻿@page
+@model QuizModel
+@{
+    ViewData["Title"] = "Quiz - Knowledge Park";
+}
+
+<h1>Basic Quiz</h1>
+
+<form method="post">
+
+    <p><b>1. What does HTML stand for?</b></p>
+    <input type="radio" name="q1" value="a" /> Hyper Text Markup Language<br />
+    <input type="radio" name="q1" value="b" /> High Text Machine Language<br /><br />
+
+    <p><b>2. Which is a programming language?</b></p>
+    <input type="radio" name="q2" value="a" /> Python<br />
+    <input type="radio" name="q2" value="b" /> MS Word<br /><br />
+
+    <button type="submit">Submit Quiz</button>
+
+</form>
+
+@if (!string.IsNullOrEmpty(Model.Result))
+{
+    <h3 style="color:green;">@Model.Result</h3>
+}
